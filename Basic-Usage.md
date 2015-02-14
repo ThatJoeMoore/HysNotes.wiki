@@ -111,5 +111,5 @@ This will generate [MethodLevelRiskyCallCommand](../blob/master/processor/src/te
 and [MethodLevelAGambleCommand](../blob/master/processor/src/test/resources/tests/example/nointerface/MethodLevelAGambleCommand.java). Notice that a facade
 class was not generated, just the two command classes.
 
-*Next: * [Configuration]
+**Next: ** [[Configuration]]
 
