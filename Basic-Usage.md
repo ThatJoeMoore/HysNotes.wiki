@@ -108,6 +108,6 @@ public class MethodLevel {
 <sup>[source](../blob/master/processor/src/test/resources/tests/example/nointerface/MethodLevel.java)</sup>
 
 This will generate [MethodLevelRiskyCallCommand](../blob/master/processor/src/test/resources/tests/example/nointerface/MethodLevelRiskyCallCommand.java)
-and [MethodLevelAGambleCommand](processor/src/test/resources/tes../blob/master/ts/example/nointerface/MethodLevelAGambleCommand.java). Notice that a facade
+and [MethodLevelAGambleCommand](../blob/master/processor/src/test/resources/tests/example/nointerface/MethodLevelAGambleCommand.java). Notice that a facade
 class was not generated, just the two command classes.
 
