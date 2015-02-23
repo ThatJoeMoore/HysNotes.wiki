@@ -1,6 +1,6 @@
-[[Home]]
+**[[Home]]**
 
-Tutorial
+**Tutorial**
 * [[Basic Usage]]
 * [[Configuration]]
 * [[Advanced Features]]
