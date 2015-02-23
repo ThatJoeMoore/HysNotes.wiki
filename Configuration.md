@@ -16,20 +16,6 @@ The method-level [@HysCommand](../blob/master/annotations/src/main/java/com/that
 
 ##Configuration Options
 
- - P = Package (@HysDefaults)
- - C = Class (@HysCommands)
- - M = Method (@HysCommand)
-
- Name            | Type    | P | C | M | Description | Default
------------------|---------|---|---|---|-------------|----
-group            | String  | X | X | X | The [Hystrix Command Group](https://github.com/Netflix/Hystrix/wiki/How-To-Use#CommandGroup) | 
-threadPool       | String  | X | X | X | Hystrix [Thread Pool](https://github.com/Netflix/Hystrix/wiki/How-To-Use#command-thread-pool) (not yet implemented)
-generatedPackage | String  | X | X | X | Package where the generated class(es) will be placed
-generateFacade   | Boolean | X | X |   | Whether or not to generate a facade class
-commandPrefix    | String  |   | X |   | Prefix 
-facadeClass      | String  |   | X |   | 
-commandName      | String  |   |   | X | 
-
 ###`group` 
 _Package, Class, Method_
 *__default__: Name of annotated class*
