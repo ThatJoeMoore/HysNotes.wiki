@@ -65,4 +65,4 @@ _Method_
 
 The name of the generated command class. By default, it is the concatenation of the value of `commandPrefix`, the method name, and the suffix 'Command'. For more, see the documentation for `commandPrefix`.
 
-**Next: ** [[Advanced Features]]
+**Next:** [[Advanced Features]]
