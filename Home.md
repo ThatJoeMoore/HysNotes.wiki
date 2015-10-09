@@ -13,6 +13,7 @@ Subject to change at any time.  Here's what we want done before 1.0:
 
 - [x] Basic interface-based usage
 - [x] Generate wrappers for non-interface classes
+- [ ] Support for invocations returning Future, Observable, etc.
 - [ ] Automatically handle declared (throws) exceptions.
 - [ ] Support for fallbacks (begun)
 - [ ] Allow for IoC wiring of fallbacks, commands, etc.
